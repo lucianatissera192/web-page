@@ -1,0 +1,84 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Georgia, 'Times New Roman', serif;
+}
+
+/* Fondo blanco y texto negro */
+body {
+    background-color: #dbb4b4;
+    color: #000000;
+    font-family: Georgia, 'Times New Roman', serif;
+}
+
+/* Títulos */
+h1, h2 {
+    text-align: center;
+    color: #222222;
+    margin: 20px 0;
+    font-family: Georgia, 'Times New Roman', serif;
+}
+
+/* Contenedor de instituciones */
+.container-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    margin: 20px;
+}
+
+/* Botones rosas */
+.container-grid a {
+    display: block;
+    padding: 12px 20px;
+    background-color: hotpink;
+    color: rgb(245, 239, 239);
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    text-align: center;
+    transition: background-color 0.3s;
+    font-family: Georgia, 'Times New Roman', serif;
+}
+
+/* Hover más oscuro */
+.container-grid a:hover {
+    background-color: deeppink;
+}
+
+/* Imagen centrada ajustada */
+.img-header {
+    display: flex;
+    justify-content: center;
+    margin: 15px 0;
+}
+
+.img-header img {
+    width: 180px;   /* tamaño controlado */
+    height: auto;
+    border-radius: 12px;  /* bordes más redondeados */
+    margin-bottom: 10px;  /* menos espacio debajo */
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2); /* sombra suave */
+}
+
+
+/* Párrafos */
+p {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 18px;
+    text-align: center;
+    line-height: 1.6;
+    margin: 15px auto;
+    max-width: 900px;
+}
+
+/* Enlaces generales (que no son botones) */
+a {
+    color: #0056b3;
+    text-decoration: underline;
+}
+
+a:hover {
+    color: #003366;
+}
